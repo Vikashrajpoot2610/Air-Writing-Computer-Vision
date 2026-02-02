@@ -1,0 +1,17 @@
+# virtual environments
+airenv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# database files
+*.db 
+                                                                                                                                             # datasets / models 
+data/
+*.csv
+*.h5
+model.h5
+
+
